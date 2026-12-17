@@ -173,6 +173,76 @@ document.addEventListener('DOMContentLoaded', function () {
 document.addEventListener('DOMContentLoaded', function () {
     // 프로젝트 데이터
     const projectData = {
+        'page1-plan': {
+            "title": "사업계획 · KPI 체계 설계",
+            "category": "PAGE1 · 전략기획",
+            "image": "./img/page1-plan.png",
+            "background": "사업부장 직속으로 2027년 사업부 사업계획(매출 부문)을 넘겨받아 매출 · 비용 계획을 작성하고, 사업부 KPI 측정 체계를 설계했습니다.<br /><br />계획과 실적을 따로 보던 구조를 KPI 정의서와 대시보드로 묶어, 사업계획부터 월 실적 보고까지 하나의 기준으로 통합했습니다.",
+            "results": [
+                        "작성 항목 18건을 WBS 47개 과제로 관리",
+                        "KPI 정의서 수립 (상위 지표 10개 · 하위 지표 13개)",
+                        "재경 실적과 연동한 KPI 대시보드 구축",
+                        "내부 사업계획서 42장 작성"
+            ],
+            "websiteUrl": "#",
+            "pdfUrl": "./pdf/page1-plan.pdf"
+        },
+        'page1-pricing': {
+            "title": "솔루션 가격 정책 리뉴얼",
+            "category": "PAGE1 · 전략기획",
+            "image": "./img/page1-pricing.png",
+            "background": "견적 파일마다 달랐던 솔루션 단가를 과거 계약 237건 대조로 바로잡고, 판매 방식별 가격 기준과 협상 하한을 세웠습니다.<br /><br />고객사 사용 인원을 취합해 적정가를 분석하고, 대표 보고를 거쳐 확정한 기준을 계약서와 견적 양식에 반영했습니다.",
+            "results": [
+                        "과거 계약 237건 대조로 단가 기준선 산출",
+                        "판매 방식 3종 (구독 · 사이트 라이선스 · 일시구매+유지보수) 기준 확정",
+                        "협상 하한과 사전 승인 절차 명문화",
+                        "표준계약서 · 견적서 · 견적 계산기에 일괄 반영"
+            ],
+            "websiteUrl": "#",
+            "pdfUrl": "./pdf/page1-pricing.pdf"
+        },
+        'page1-contract': {
+            "title": "계약관리 체계 구축",
+            "category": "PAGE1 · 전략기획",
+            "image": "./img/page1-contract.png",
+            "background": "제약 · 바이오 고객사 20여 곳의 신규 · 갱신 계약을 전담하며, 지연과 독소조항을 체결 전에 잡아내는 관리 체계를 만들었습니다.<br /><br />계약 진행을 매일 자동 기록하고, 독소조항 판별 기준과 계약별 기록 보관 체계를 세웠습니다.",
+            "results": [
+                        "2026년 4분기 통제 가능 지연 0건",
+                        "독소조항이 남은 채 체결된 계약 0건",
+                        "독소조항 판별 기준 수립 (7유형 · 3등급)",
+                        "계약 자료 136건 정합성 검증, 표준계약서 4종 개정"
+            ],
+            "websiteUrl": "#",
+            "pdfUrl": "./pdf/page1-contract.pdf"
+        },
+        'page1-ai': {
+            "title": "AI 업무 자동화 · 효율 수치화",
+            "category": "PAGE1 · 전략기획",
+            "image": "./img/page1-ai.png",
+            "background": "계약서 검토 · 견적 발행 · 계약 대장 · 정산 목록 등 반복 업무를 AI Agent로 자동화하고, 절감 시간을 수치로 관리했습니다.<br /><br />작업 시간을 자동으로 기록해 수기 기준값과 비교하는 측정 체계를 함께 만들었습니다.",
+            "results": [
+                        "계약서 검토 시간 94% 단축 (건당 180분 → 10분 이내)",
+                        "자동 흐름 15종 운영",
+                        "11월 측정 업무 기준 33시간 절감",
+                        "사용 안내서 · 기능명세서 팀 배포"
+            ],
+            "websiteUrl": "#",
+            "pdfUrl": "./pdf/page1-ai.pdf"
+        },
+        'page1-expo': {
+            "title": "박람회 성과 분석",
+            "category": "PAGE1 · 전략기획",
+            "image": "./img/page1-expo.png",
+            "background": "제약 · 바이오 박람회 참가 실무를 맡아 초청부터 현장 운영, 결과 분석까지 수행했습니다.<br /><br />리드를 등급으로 나누고, 성과가 나온 경로와 작동하지 않은 경로를 구분해 다음 행사의 기준선을 세웠습니다.",
+            "results": [
+                        "초청 메일 790명 발송, 설문 랜딩 페이지 제작",
+                        "리드 103건 확보, 4개 등급으로 분류",
+                        "최우선 등급 5건 확보 (목표 100% 달성)",
+                        "원인 분석과 개선안을 결과보고서로 제출"
+            ],
+            "websiteUrl": "#",
+            "pdfUrl": "./pdf/page1-expo.pdf"
+        },
         dashboard: {
             title: '데이터 대시보드 페이지 기획·제작',
             category: 'CEO Staff',
