@@ -427,6 +427,9 @@ document.addEventListener('DOMContentLoaded', function () {
             websiteTextNode.textContent = project.websiteText || '웹사이트 가기';
         }
 
+        // 웹사이트 연결이 없는 프로젝트는 단추를 숨김 (PDF 단추가 가로를 채움)
+        modalWebsite.style.display = (project.websiteUrl && project.websiteUrl !== '#') ? '' : 'none';
+
         if (project.pdfUrl && project.pdfUrl !== '#') {
             modalPdf.href = project.pdfUrl;
             modalPdf.classList.remove('disabled');
