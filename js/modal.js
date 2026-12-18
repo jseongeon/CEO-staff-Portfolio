@@ -437,7 +437,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // 웹사이트 보조 텍스트 처리
         const buttonsContainer = document.querySelector('#projectModal .project-modal-buttons');
-        const existingSubText = buttonsContainer.querySelector('.project-modal-btn-subtext');
+        const existingSubText = buttonsContainer.parentElement.querySelector('.project-modal-btn-subtext'); // 문구는 단추 묶음 뒤에 붙으므로 부모에서 찾아 지움
         if (existingSubText) existingSubText.remove();
 
         if (project.websiteSubText) {
